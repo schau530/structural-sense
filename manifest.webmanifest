@@ -1,6 +1,6 @@
 {
   "name": "Structural Sense",
-  "short_name": "Struct Sense",
+  "short_name": "Struct S",
   "description": "A daily structural engineering fundamentals game: deflected shapes, shear and bending moment diagrams for beams and frames.",
   "start_url": "./",
   "scope": "./",
